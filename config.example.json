@@ -1,0 +1,15 @@
+{
+  "name": "KS03~XXXXXX",
+  "address": "AA:BB:CC:DD:EE:FF",
+  "host": "127.0.0.1",
+  "port": 8791,
+  "state_file": "state.json",
+  "scan_timeout": 5.0,
+  "connect_timeout": 12.0,
+  "state_wait": 1.8,
+  "deadline": 6.5,
+  "brightness_step": 20,
+  "verify_alexa": true,
+  "alexa_app_id": "",
+  "silent_success": true
+}

@@ -1,0 +1,17 @@
+[Unit]
+Description=KS Light Alexa bridge (Bluetooth LE for the KS03 LED strip)
+After=bluetooth.service network-online.target
+Wants=network-online.target
+
+[Service]
+Type=simple
+User=pihub
+SupplementaryGroups=bluetooth
+WorkingDirectory=/home/pihub/ks-alexa-bridge
+ExecStart=/usr/bin/python3 /home/pihub/ks-alexa-bridge/ks_bridge.py
+Restart=on-failure
+RestartSec=5
+Environment=PYTHONUNBUFFERED=1
+
+[Install]
+WantedBy=multi-user.target

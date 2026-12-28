@@ -1,0 +1,292 @@
+{
+  "interactionModel": {
+    "languageModel": {
+      "invocationName": "ks light",
+      "intents": [
+        {
+          "name": "AMAZON.CancelIntent",
+          "samples": []
+        },
+        {
+          "name": "AMAZON.HelpIntent",
+          "samples": []
+        },
+        {
+          "name": "AMAZON.StopIntent",
+          "samples": []
+        },
+        {
+          "name": "AMAZON.FallbackIntent",
+          "samples": []
+        },
+        {
+          "name": "TurnOnIntent",
+          "slots": [],
+          "samples": [
+            "turn on the lights",
+            "turn the lights on",
+            "switch on the lights",
+            "switch the lights on",
+            "turn on my lights",
+            "turn on the light",
+            "turn the light on",
+            "lights on",
+            "light on",
+            "turn it on",
+            "turn them on",
+            "turn on",
+            "put the lights on",
+            "put on the lights"
+          ]
+        },
+        {
+          "name": "TurnOffIntent",
+          "slots": [],
+          "samples": [
+            "turn off the lights",
+            "turn the lights off",
+            "switch off the lights",
+            "switch the lights off",
+            "turn off my lights",
+            "turn off the light",
+            "turn the light off",
+            "lights off",
+            "light off",
+            "turn it off",
+            "turn them off",
+            "turn off",
+            "put the lights off",
+            "put out the lights"
+          ]
+        },
+        {
+          "name": "SetColourIntent",
+          "slots": [
+            {
+              "name": "colour",
+              "type": "COLOUR"
+            }
+          ],
+          "samples": [
+            "set the lights to {colour}",
+            "set the light to {colour}",
+            "change the lights to {colour}",
+            "change the light to {colour}",
+            "change the colour to {colour}",
+            "change colour to {colour}",
+            "set the colour to {colour}",
+            "set colour to {colour}",
+            "make the lights {colour}",
+            "make the light {colour}",
+            "make them {colour}",
+            "make it {colour}",
+            "turn the lights {colour}",
+            "turn the light {colour}",
+            "turn them {colour}",
+            "turn it {colour}",
+            "put the lights {colour}",
+            "colour {colour}"
+          ]
+        },
+        {
+          "name": "SetBrightnessIntent",
+          "slots": [
+            {
+              "name": "brightness",
+              "type": "AMAZON.NUMBER"
+            }
+          ],
+          "samples": [
+            "set the brightness to {brightness} percent",
+            "set the brightness to {brightness}",
+            "set brightness to {brightness} percent",
+            "set brightness to {brightness}",
+            "set brightness {brightness}",
+            "brightness {brightness}",
+            "set the lights to {brightness} percent",
+            "set the light to {brightness} percent",
+            "set the lights to {brightness}",
+            "dim the lights to {brightness} percent",
+            "dim the light to {brightness} percent",
+            "make the lights {brightness} percent",
+            "turn the brightness to {brightness} percent",
+            "turn the brightness up to {brightness} percent",
+            "turn the brightness down to {brightness} percent"
+          ]
+        },
+        {
+          "name": "BrightenIntent",
+          "slots": [],
+          "samples": [
+            "make the lights brighter",
+            "make the light brighter",
+            "make them brighter",
+            "make it brighter",
+            "brighter",
+            "turn up the lights",
+            "turn up the light",
+            "brighten the lights",
+            "brighten the light",
+            "brighten",
+            "increase the brightness",
+            "turn the lights up",
+            "turn them up",
+            "turn it up"
+          ]
+        },
+        {
+          "name": "DimIntent",
+          "slots": [],
+          "samples": [
+            "make the lights dimmer",
+            "make the light dimmer",
+            "make them dimmer",
+            "make it dimmer",
+            "dimmer",
+            "turn down the lights",
+            "turn down the light",
+            "dim the lights",
+            "dim the light",
+            "dim",
+            "decrease the brightness",
+            "lower the brightness",
+            "turn the lights down",
+            "turn them down",
+            "turn it down"
+          ]
+        },
+        {
+          "name": "GetStateIntent",
+          "slots": [],
+          "samples": [
+            "is the light on",
+            "are the lights on",
+            "is the light off",
+            "are the lights off",
+            "what colour are the lights",
+            "what colour is the light",
+            "what colour is it",
+            "what is the brightness",
+            "what's the brightness",
+            "how bright are the lights",
+            "what are the lights set to",
+            "what is the state of the lights",
+            "check the lights"
+          ]
+        }
+      ],
+      "types": [
+        {
+          "name": "COLOUR",
+          "values": [
+            {
+              "name": {
+                "value": "white",
+                "synonyms": [
+                  "plain white",
+                  "bright white"
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "warm white",
+                "synonyms": [
+                  "warm",
+                  "warm light",
+                  "warm lights",
+                  "soft white",
+                  "warm glow"
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "cool white",
+                "synonyms": [
+                  "cool",
+                  "cool light",
+                  "cool lights",
+                  "daylight"
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "blue",
+                "synonyms": [
+                  "deep blue"
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "cyan",
+                "synonyms": [
+                  "light blue",
+                  "turquoise",
+                  "aqua"
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "red",
+                "synonyms": [
+                  "crimson"
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "green",
+                "synonyms": [
+                  "emerald"
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "purple",
+                "synonyms": [
+                  "violet"
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "pink",
+                "synonyms": [
+                  "magenta",
+                  "rose"
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "amber",
+                "synonyms": [
+                  "amber glow"
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "orange",
+                "synonyms": []
+              }
+            },
+            {
+              "name": {
+                "value": "yellow",
+                "synonyms": [
+                  "gold"
+                ]
+              }
+            }
+          ]
+        }
+      ]
+    }
+  }
+}
